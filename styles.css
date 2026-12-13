@@ -347,6 +347,7 @@
     height: clamp(8.5rem, 16vw, 12.5rem);
     border-radius: 50%;
     object-fit: cover;
+    object-position: center 12%;
     border: 2px solid var(--border-strong);
     background: var(--surface-subtle);
   }
@@ -492,10 +493,29 @@
 
   .project-media {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
+    object-position: center top;
     border-block-end: 1px solid var(--border);
     background: var(--surface-subtle);
+  }
+
+  .project-media--center {
+    object-position: center;
+  }
+
+  @media (min-width: 761px) {
+    .project-card--split {
+      display: grid;
+      grid-template-columns: minmax(17rem, 23rem) minmax(0, 1fr);
+    }
+
+    .project-card--split .project-media {
+      height: 100%;
+      aspect-ratio: auto;
+      border-block-end: 0;
+      border-inline-end: 1px solid var(--border);
+    }
   }
 
   .project-body {
