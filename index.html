@@ -1,671 +1,543 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="auto">
+<html lang="en" dir="ltr">
   <head>
-    <script src="./assets/js/color-modes.js"></script>
-
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="" />
-
-    <title>Abd Alrahman's Portfolio</title>
-
-    <link
-      rel="canonical"
-      href="https://getbootstrap.com/docs/5.3/examples/carousel/"
+    <meta name="color-scheme" content="light dark" />
+    <title>Abd Alrahman Atieh — Software Engineer</title>
+    <meta
+      name="description"
+      content="Software Engineer (B.Sc. Sweden) specializing in automation, internal tools, programmatic video (GSAP/Remotion/FFmpeg), and remote engineering."
     />
+    <meta property="og:title" content="Abd Alrahman Atieh — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Automation, internal tools, programmatic video demos, and remote software engineering."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://abdalrahman01.github.io/" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"
     />
-
-    <link href="./assets/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-    <style>
-      .bd-placeholder-img {
-        font-size: 1.125rem;
-        text-anchor: middle;
-        -webkit-user-select: none;
-        -moz-user-select: none;
-        user-select: none;
-      }
-
-      @media (min-width: 768px) {
-        .bd-placeholder-img-lg {
-          font-size: 3.5rem;
-        }
-      }
-
-      .b-example-divider {
-        width: 100%;
-        height: 3rem;
-        background-color: rgba(0, 0, 0, 0.1);
-        border: solid rgba(0, 0, 0, 0.15);
-        border-width: 1px 0;
-        box-shadow: inset 0 0.5em 1.5em rgba(0, 0, 0, 0.1),
-          inset 0 0.125em 0.5em rgba(0, 0, 0, 0.15);
-      }
-
-      .b-example-vr {
-        flex-shrink: 0;
-        width: 1.5rem;
-        height: 100vh;
-      }
-
-      .bi {
-        vertical-align: -0.125em;
-        fill: currentColor;
-      }
-
-      .nav-scroller {
-        position: relative;
-        z-index: 2;
-        height: 2.75rem;
-        overflow-y: hidden;
-      }
-
-      .nav-scroller .nav {
-        display: flex;
-        flex-wrap: nowrap;
-        padding-bottom: 1rem;
-        margin-top: -1px;
-        overflow-x: auto;
-        text-align: center;
-        white-space: nowrap;
-        -webkit-overflow-scrolling: touch;
-      }
-
-      .btn-bd-primary {
-        --bd-violet-bg: #712cf9;
-        --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
-
-        --bs-btn-font-weight: 600;
-        --bs-btn-color: var(--bs-white);
-        --bs-btn-bg: var(--bd-violet-bg);
-        --bs-btn-border-color: var(--bd-violet-bg);
-        --bs-btn-hover-color: var(--bs-white);
-        --bs-btn-hover-bg: #6528e0;
-        --bs-btn-hover-border-color: #6528e0;
-        --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
-        --bs-btn-active-color: var(--bs-btn-hover-color);
-        --bs-btn-active-bg: #5a23c8;
-        --bs-btn-active-border-color: #5a23c8;
-      }
-
-      .bd-mode-toggle {
-        z-index: 1500;
-      }
-
-      .bd-mode-toggle .dropdown-menu .active .bi {
-        display: block !important;
-      }
-
-      .max-width-pics {
-        max-width: 100%;
-        height: auto;
-      }
-    </style>
-
-    <!-- Custom styles for this template -->
-    <link href="carousel.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
   </head>
+
   <body>
-    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
-      <symbol id="check2" viewBox="0 0 16 16">
-        <path
-          d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"
-        />
-      </symbol>
-      <symbol id="circle-half" viewBox="0 0 16 16">
-        <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z" />
-      </symbol>
-      <symbol id="moon-stars-fill" viewBox="0 0 16 16">
-        <path
-          d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"
-        />
-        <path
-          d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"
-        />
-      </symbol>
-      <symbol id="sun-fill" viewBox="0 0 16 16">
-        <path
-          d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"
-        />
-      </symbol>
-    </svg>
+    <a href="#main-heading" class="skip-link" data-i18n="skipLink">Skip to main content</a>
 
-    <div
-      class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle"
-    >
-      <button
-        class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center"
-        id="bd-theme"
-        type="button"
-        aria-expanded="false"
-        data-bs-toggle="dropdown"
-        aria-label="Toggle theme (auto)"
-      >
-        <svg class="bi my-1 theme-icon-active" width="1em" height="1em">
-          <use href="#circle-half"></use>
-        </svg>
-        <span class="visually-hidden" id="bd-theme-text">Toggle theme</span>
-      </button>
-      <ul
-        class="dropdown-menu dropdown-menu-end shadow"
-        aria-labelledby="bd-theme-text"
-      >
-        <li>
-          <button
-            type="button"
-            class="dropdown-item d-flex align-items-center"
-            data-bs-theme-value="light"
-            aria-pressed="false"
-          >
-            <svg class="bi me-2 opacity-50" width="1em" height="1em">
-              <use href="#sun-fill"></use>
-            </svg>
-            Light
-            <svg class="bi ms-auto d-none" width="1em" height="1em">
-              <use href="#check2"></use>
-            </svg>
-          </button>
-        </li>
-        <li>
-          <button
-            type="button"
-            class="dropdown-item d-flex align-items-center"
-            data-bs-theme-value="dark"
-            aria-pressed="false"
-          >
-            <svg class="bi me-2 opacity-50" width="1em" height="1em">
-              <use href="#moon-stars-fill"></use>
-            </svg>
-            Dark
-            <svg class="bi ms-auto d-none" width="1em" height="1em">
-              <use href="#check2"></use>
-            </svg>
-          </button>
-        </li>
-        <li>
-          <button
-            type="button"
-            class="dropdown-item d-flex align-items-center active"
-            data-bs-theme-value="auto"
-            aria-pressed="true"
-          >
-            <svg class="bi me-2 opacity-50" width="1em" height="1em">
-              <use href="#circle-half"></use>
-            </svg>
-            Auto
-            <svg class="bi ms-auto d-none" width="1em" height="1em">
-              <use href="#check2"></use>
-            </svg>
-          </button>
-        </li>
-      </ul>
-    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span data-i18n="brandName">Abd Alrahman Atieh</span>
+        </a>
 
-    <header data-bs-theme="dark">
-      <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">Portfolio</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarCollapse"
-            aria-controls="navbarCollapse"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav me-auto mb-2 mb-md-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./contact.html">Contact</a>
-              </li>
+        <div class="nav-group">
+          <nav aria-label="Primary">
+            <ul class="nav-list">
+              <li><a class="nav-link" href="#services" data-i18n="navServices">Services</a></li>
+              <li><a class="nav-link" href="#work" data-i18n="navWork">Work</a></li>
+              <li><a class="nav-link" href="#experience" data-i18n="navExperience">Experience</a></li>
+              <li><a class="nav-link" href="#contact" data-i18n="navContact">Contact</a></li>
             </ul>
-          </div>
+          </nav>
+
+          <button
+            id="lang-toggle"
+            type="button"
+            class="lang-toggle"
+            aria-label="Switch language to Arabic"
+          >
+            العربية
+          </button>
         </div>
-      </nav>
+      </div>
     </header>
 
-    <main>
-        <!-- Marketing messaging and featurettes
-  ================================================== -->
-        <!-- Wrap the rest of the page in another container to center all the content. -->
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="statusPill">Available for Remote &amp; Project Work</span>
+            </p>
 
-        <div class="container marketing">
-          <!-- Three columns of text below the carousel -->
-          <div class="row">
-            <div class="col-lg-4"></div>
-            <!-- /.col-lg-4 -->
-            <div class="col-lg-4">
-              <img
-                src="assets/headshot.png"
-                alt=""
-                width="140"
-                height="140"
-                class="rounded-circle"
-              />
+            <h1 id="main-heading" class="hero-title" tabindex="-1" data-i18n="heroTitle">
+              Software Engineer building automation, internal tools &amp; programmatic video.
+            </h1>
 
-              <h2 class="fw-normal">Software Engineer in AI and Embedded</h2>
-              <p>
-                I am a passionate software developer with expertise in AI and
-                Embedded Linux. I thrive on learning new things and am always
-                motivated to achieve the best results. I value teamwork and
-                believe in the power of collaboration to drive success.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="./contact.html">Contact &raquo;</a>
-              </p>
+            <p class="hero-lead" data-i18n="heroLead">
+              B.Sc. in Computer Science &amp; Engineering (Sweden). Former engineering intern at HMS
+              Industrial Networks and Field Application Support Engineer at Nohau Solutions. I turn
+              repetitive workflows and product stories into clean, reliable software.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="mailto:abdalrahman.atieh@gmail.com"
+                data-i18n="ctaEmail"
+              >
+                Email Me
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-copy-email
+                data-feedback="hero-copy-status"
+                data-i18n="ctaCopy"
+              >
+                Copy Email
+              </button>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/abdalrahman01"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="ctaGithub"
+              >
+                GitHub
+              </a>
             </div>
-            <!-- /.col-lg-4 -->
-            <div class="col-lg-4"></div>
-            <!-- /.col-lg-4 -->
-          </div>
-          <!-- /.row -->
-
-          <!-- START THE FEATURETTES -->
-          <hr class="featurette-divider" />
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                HMS Industrial Networks
-                <span class="text-body-secondary">Internship</span>
-              </h2>
-              <p class="lead">
-                At HMS Industrial Networks, I worked as a student intern for over a year, focusing on testing and developing new products in areas like AI, embedded systems, and 5G.
-              </p>
-            </div>
-            <div class="col-md-5 order-md-1">
-              <img src="assets/HMS.jpg" width="400" height="400" alt="" class="max-width-pics">
-            </div>
+            <p id="hero-copy-status" class="copy-feedback" role="status" aria-live="polite"></p>
           </div>
 
-          <hr class="featurette-divider" />
-          <hr class="featurette-divider" />
-          <div class="row featurette">
-            <div class="col-md-6">
-              <h2 class="featurette-heading fw-normal lh-1">Human Detector</h2>
-              <p class="lead">
-                Trained an object detection model using TensorFlow to detect
-                humans, then deployed the optimized TFLite version to a
-                Raspberry Pi. Developed a web interface using Django for
-                interacting with the model.
-                <br />
-                <b>Skills: </b> Machine Learning, TensorFlow, TFLite, Computer
-                Vision, Fullstack Development (Django, Bootstrap).
-              </p>
-              <!-- <p>
-                <a class="btn btn-secondary" href="#"
-                  >View Github repo &raquo;</a
-                >
-              </p> -->
-            </div>
-            <div class="col-md-6">
-              <h2 class="featurette-heading fw-normal lh-1">
-                VPN Web Interface
-              </h2>
-              <p class="lead">
-                Built an interactive web page to configure and control the VPN
-                clients for HMS products.
-                <br />
-                <b>Skills: </b> Networking, Embedded Linux, Cross-Compiling, C
-                Programming, Web Development (JavaScript), CGI Endpoints, CMake,
-                Git.
-              </p>
-              <!-- <p>
-                <a class="btn btn-secondary" href="#"
-                  >View Github repo &raquo;</a
-                >
-              </p> -->
-            </div>
+          <div class="hero-avatar-wrap">
+            <img
+              class="hero-avatar"
+              src="./assets/headshot.png"
+              alt="Portrait of Abd Alrahman Atieh"
+              width="200"
+              height="200"
+              fetchpriority="high"
+            />
           </div>
-          <div class="row featurette">
-            <div class="col-md-6">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Distance Sensor Plotter
-              </h2>
-              <p class="lead">
-                Connected an industrial router to a PLC and developed a Python
-                application to read and control the PLC in JupyterLab. Deployed
-                the app using Docker.
-                <br />
-                <b>Skills: </b> Python, JupyterLab, Modbus TCP, Docker.
-              </p>
-              <!-- <p>
-                <a class="btn btn-secondary" href="#"
-                  >View Github repo &raquo;</a
-                >
-              </p> -->
-            </div>
-            <div class="col-md-6">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Reading Sensors Using SPI
-              </h2>
-              <p class="lead">
-                Created a C++ program to interface a sensor with an industrial
-                router using SPI, then deployed it in a Docker container.
-                <br />
-                <b>Skills: </b> C++, Cross-Compiling, SPI, Embedded Linux, Git.
-              </p>
-              <!-- <p>
-                <a class="btn btn-secondary" href="#"
-                  >View Github repo &raquo;</a
-                >
-              </p> -->
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Academic Projects
-                <span class="text-body-secondary"
-                  >Bachelor’s Degree - Halmstad University</span
-                >
-              </h2>
-              <!-- <p class="lead">
-                Another featurette? Of course. More placeholder content here to
-                give you an idea of how this layout would work with some actual
-                real-world content in place.
-              </p> -->
-            </div>
-            <div class="col-md-5 order-md-1">
-              <!--  -->
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Auto-Generate CAD Drawings from Text Descriptions
-                <span class="text-body-secondary">(Text-to-CAD).</span>
-              </h2>
-              <p class="lead">
-                Developed a system that generates 3D models from text
-                descriptions. A Large Language Model (CodeLlama) is used to
-                convert text to code, which is then compiled into 3D models via
-                the Blender Python API. Evaluated the output by comparing it
-                with models generated by ChatGPT and Microsoft's Copilot.
-                <br />
-                <b>Skills: </b> Blender API, CodeLlama, Python, Text-to-3D,
-                AI/LLMs, In-Context Learning (ICL), Synthetic Data Generation.
-              </p>
-
-              <p>
-                <a class="btn btn-secondary" href="https://hh.diva-portal.org/smash/record.jsf?pid=diva2%3A1871889"
-                  >View Thesis &raquo;</a>
-              </p>
-            </div>
-            <div class="col-md-5">
-              <img src="assets/grad.jpeg" width="400" height="400" alt="" class="max-width-pics">
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Project Greenhouse
-                
-              </h2>
-              <p class="lead">
-                Built a greenhouse controller using Arduino and sensors for
-                climate monitoring and automation.
-                <br />
-                <b>Skills: </b> Arduino, C++, Sensors, Automation, Greenhouse
-                Control, C Programming, JTAG, Debugging, Reading Datasheets/Spec
-                Sheets.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/CSI"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-            <div class="col-md-5 order-md-1">
-              <img src="assets/greenhouse.jpg" alt="" class="max-width-pics">
-            </div>
-          </div>
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Sokoban Game
-                <span class="text-body-secondary">(Java).</span>
-              </h2>
-              <p class="lead">
-                Developed a Java version of the classic Sokoban puzzle game.
-                <br />
-                <b>Skills: </b> Java, Game Development, Object-Oriented
-                Programming (OOP), Algorithms, Data Structures.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/AOOP"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-            <div class="col-md-5">
-              <img src="assets/sokobon.png" width="400" height="400" alt="" class="max-width-pics">
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                A Algorithm Implementation*
-                <span class="text-body-secondary">Internship</span>
-              </h2>
-              <p class="lead">
-                Created a GUI-based Java project that demonstrates the A* search
-                algorithm.
-                <br />
-                <b>Skills: </b> Java, GUI, Algorithms, Data Structures.
-              </p>
-               <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/Astar"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-
-            <div class="col-md-5 order-md-1">
-              
-              <img src="assets/school.jpeg" width="400" height="400" alt="" class="max-width-pics">
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Realtime Microkernel
-                <span class="text-body-secondary">( C ).</span>
-              </h2>
-              <p class="lead">
-                Implemented a microkernel from scratch for a microprocessor, focusing on real-time performance.
-                <br />
-                <b>Skills: </b> Microkernel, Real-Time Systems, Embedded Systems, Microprocessors, C, Unit Testing, JTAG, Memory Management.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/rtmk_public"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-            <div class="col-md-5">
-              <img src="assets/RTMK.jpeg" width="400" height="400" alt="" class="max-width-pics">
-            </div>
-          </div>
-
-          <hr class="featurette-divider" />
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-7 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                High School Projects
-              </h2>
-              <p class="lead">
-                Gislaved High School
-                <br />
-              </p>
-            </div>
-
-            <div class="col-md-5 order-md-1">
-              <!--  -->
-            </div>
-          </div>
-          <hr class="featurette-divider" />
-
-
-          <hr class="featurette-divider" />
-
-          <div class="row featurette">
-            <div class="col-md-6 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Tic-Tac-Toe Game
-                <span class="text-body-secondary">(C#)</span>
-              </h2>
-              <p class="lead">
-                Designed a customizable Tic-Tac-Toe game with selectable board sizes (3x3 to 9x9).
-                <br />
-                <b>Skills: </b> C#, Game Development, Object-Oriented Programming (OOP), Algorithms, Data Structures, .Net Framework.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/TicTacToe"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-
-            <div class="col-md-6 order-md-1">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Object Detection Android App
-                <span class="text-body-secondary">(Kotlin).</span>
-              </h2>
-              <p class="lead">
-                Developed an Android app for my graduation project that utilizes a TFLite object detection model. The app displays camera previews and draws bounding boxes around detected objects.
-                <br />
-                <b>Skills: </b> Kotlin, Android Development, TensorFlow Lite, Object Detection, Graduation Project.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/Qumrax_"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-          </div>
-         
-
-          <div class="row featurette">
-            <div class="col-md-6 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                PHP Login Page
-              </h2>
-              <p class="lead">
-                Created a login page as part of an introductory course, connecting it to a database for authentication.
-                <br />
-                <b>Skills: </b>  PHP, MySQL, Web Development, Database Connection.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/inloggningssytem"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-
-            <div class="col-md-6 order-md-1">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Arduino Calculator
-              </h2>
-              <p class="lead">
-                Built a basic calculator using a keypad and an LCD screen.
-                <br />
-                <b>Skills: </b> Arduino, Electronics, Keypad, LCD Screen.
-              </p>
-              <!-- <p>
-                <a class="btn btn-secondary" href="#"
-                  >View Github repo &raquo;</a
-                >
-              </p> -->
-            </div>
-          </div>
-
-        
-
-
-          <div class="row featurette">
-            <div class="col-md-6 order-md-2">
-              <h2 class="featurette-heading fw-normal lh-1">
-                School Newspaper Mockup
-              </h2>
-              <p class="lead">
-                Created a mock website for a school newspaper using Angular.
-                <br />
-                <b>Skills: </b> Angular, TypeScript, Frontend Development.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/GisGyms-Tidning"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-
-            <div class="col-md-6 order-md-1">
-              <h2 class="featurette-heading fw-normal lh-1">
-                Portfolio Mockup
-                <span class="text-body-secondary">(Frontend).</span>
-              </h2>
-              <p class="lead">
-                Developed a static webpage using HTML, SASS, CSS, and JavaScript to showcase my portfolio.<br />
-                <b>Skills: </b> HTML, SASS, CSS, JavaScript, Frontend Development.
-              </p>
-              <p>
-                <a class="btn btn-secondary" href="https://github.com/abdalrahman01/MikeSmith"
-                  >View Github repo &raquo;</a
-                >
-              </p>
-            </div>
-          </div>
-          <hr class="featurette-divider" />
-
-          <!-- /END THE FEATURETTES -->
         </div>
-        <!-- /.container -->
+      </section>
 
-        <!-- FOOTER -->
-        <footer class="container">
-          <p class="float-end"><a href="#">Back to top</a></p>
-          <p>
-            &copy; Abd Alrahman Atieh &middot;
-            <a href="mailto:abdalrahaman.atieh@gmail.com"
-              >abdalrahaman.atieh@gmail.com</a
-            >
-            &middot; +46 (0)76 220 0930
-          </p>
-        </footer>
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="servicesEyebrow">Services</span>
+            <h2 class="section-title" data-i18n="servicesTitle">How I can help your team</h2>
+            <p data-i18n="servicesLead">
+              Focused engineering and production services built for startups, SaaS teams, and remote
+              engineering organizations.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="card">
+              <span class="card-index">01</span>
+              <h3 class="card-title" data-i18n="s1Title">Programmatic Video &amp; SaaS Demos</h3>
+              <p data-i18n="s1Desc">
+                Short, sharp product demos and explainer videos engineered with GSAP, Remotion, and
+                FFmpeg. Template-driven pipelines that stay consistent and fast to iterate.
+              </p>
+              <ul class="tags" role="list">
+                <li class="tag">Remotion</li>
+                <li class="tag">GSAP</li>
+                <li class="tag">FFmpeg</li>
+                <li class="tag">TypeScript</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <span class="card-index">02</span>
+              <h3 class="card-title" data-i18n="s2Title">Automation &amp; Internal Tools</h3>
+              <p data-i18n="s2Desc">
+                Custom dashboards, document/data automation pipelines (Python, openpyxl,
+                python-docx, pypdf), Google Apps Script workflows, and Dockerized utilities that
+                eliminate manual overhead.
+              </p>
+              <ul class="tags" role="list">
+                <li class="tag">Python</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Apps Script</li>
+                <li class="tag">Docker</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <span class="card-index">03</span>
+              <h3 class="card-title" data-i18n="s3Title">Part-Time Remote Engineering</h3>
+              <p data-i18n="s3Desc">
+                Flexible remote support (10–15 hrs/week) for European and international teams: QA
+                automation, internal scripting, embedded Linux / C / C++, and technical application
+                support.
+              </p>
+              <ul class="tags" role="list">
+                <li class="tag">Embedded Linux</li>
+                <li class="tag">C / C++</li>
+                <li class="tag">QA Automation</li>
+                <li class="tag">Tech Support</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="workEyebrow">Selected Work</span>
+            <h2 class="section-title" data-i18n="workTitle">Engineering projects &amp; case studies</h2>
+            <p data-i18n="workLead">
+              A curated selection of systems, automation tools, and R&amp;D engineering work.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card project-card--featured">
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-category" data-i18n="p1Cat">
+                    Programmatic Video · Open Source
+                  </span>
+                </div>
+                <h3 class="card-title" data-i18n="p1Title">
+                  Programmatic Motion-Graphics Video Engine
+                </h3>
+                <p data-i18n="p1Desc">
+                  A JSON-driven deterministic GSAP motion-graphics engine with a web-based RTL
+                  visual editor, token-based theming, schema validation, and a frame-accurate
+                  Playwright + FFmpeg MP4 renderer supporting 1080×1920 and 16:9 formats.
+                </p>
+                <ul class="tags" role="list">
+                  <li class="tag">TypeScript</li>
+                  <li class="tag">GSAP</li>
+                  <li class="tag">Python</li>
+                  <li class="tag">Playwright</li>
+                  <li class="tag">FFmpeg</li>
+                  <li class="tag">JSON Schema</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://github.com/abdalrahman01/video-template"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="p1Link"
+                  >
+                    View repository →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-body">
+                <span class="project-category" data-i18n="p2Cat">Automation &amp; Dashboards</span>
+                <h3 class="card-title" data-i18n="p2Title">Operations &amp; Reporting Dashboards</h3>
+                <p data-i18n="p2Desc">
+                  Production scheduling and supervisor reporting dashboards built with TypeScript,
+                  JavaScript, and Google Apps Script to replace error-prone manual spreadsheets with
+                  automated reporting workflows.
+                </p>
+                <ul class="tags" role="list">
+                  <li class="tag">TypeScript</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Google Apps Script</li>
+                  <li class="tag">Google Sheets</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://github.com/abdalrahman01/dashboard-mushref-marhaleh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="p2Link"
+                  >
+                    View public dashboard repo →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-media"
+                src="./assets/grad.jpeg"
+                alt="Text-to-CAD generated 3D model output from Blender Python API"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <span class="project-category" data-i18n="p3Cat">
+                  B.Sc. Thesis · Halmstad University
+                </span>
+                <h3 class="card-title" data-i18n="p3Title">Text-to-CAD Generation with LLMs</h3>
+                <p data-i18n="p3Desc">
+                  Evaluated and built an automated pipeline generating 3D CAD geometry from
+                  natural-language prompts using CodeLlama and the Blender Python API, benchmarked
+                  against ChatGPT and GitHub Copilot.
+                </p>
+                <ul class="tags" role="list">
+                  <li class="tag">Python</li>
+                  <li class="tag">CodeLlama</li>
+                  <li class="tag">Blender API</li>
+                  <li class="tag">LLMs</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://hh.diva-portal.org/smash/record.jsf?pid=diva2%3A1871889"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="p3Link"
+                  >
+                    Read published thesis (DiVA) →
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--featured">
+              <img
+                class="project-media"
+                src="./assets/HMS.jpg"
+                alt="HMS Industrial Networks industrial networking and embedded R&D"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <span class="project-category" data-i18n="p4Cat">
+                  Industrial R&amp;D · HMS Industrial Networks
+                </span>
+                <h3 class="card-title" data-i18n="p4Title">
+                  Embedded Linux, AI &amp; Networking Prototypes
+                </h3>
+                <p data-i18n="p4Desc">
+                  Over one year of R&amp;D prototyping and product testing across AI edge inference,
+                  embedded Linux networking, and industrial protocols:
+                </p>
+                <ul class="project-bullets" role="list">
+                  <li data-i18n="p4b1">
+                    Edge Human Detector: TensorFlow Lite object detection on Raspberry Pi with a
+                    Django web UI.
+                  </li>
+                  <li data-i18n="p4b2">
+                    VPN Web Interface: Embedded Linux C/CGI web UI for configuring VPN clients on
+                    HMS routers.
+                  </li>
+                  <li data-i18n="p4b3">
+                    Modbus TCP Distance Plotter: Python &amp; JupyterLab telemetry tool deployed via
+                    Docker.
+                  </li>
+                  <li data-i18n="p4b4">
+                    SPI Sensor Interface: Cross-compiled C++ sensor integration running on
+                    industrial routers.
+                  </li>
+                </ul>
+                <ul class="tags" role="list">
+                  <li class="tag">Embedded Linux</li>
+                  <li class="tag">C / C++</li>
+                  <li class="tag">Python</li>
+                  <li class="tag">Docker</li>
+                  <li class="tag">TFLite</li>
+                  <li class="tag">Modbus TCP</li>
+                  <li class="tag">SPI</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-media"
+                src="./assets/RTMK.jpeg"
+                alt="Real-time embedded microkernel and microcontroller setup"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <span class="project-category" data-i18n="p5Cat">Systems &amp; Embedded</span>
+                <h3 class="card-title" data-i18n="p5Title">
+                  Real-Time Microkernel &amp; FreeRTOS on STM32F4
+                </h3>
+                <p data-i18n="p5Desc">
+                  Built a real-time microprocessor microkernel from scratch in C, alongside FreeRTOS
+                  integration on STM32F4 using STM32CubeMX, Keil uVision, and Percepio Tracealyzer.
+                </p>
+                <ul class="tags" role="list">
+                  <li class="tag">C</li>
+                  <li class="tag">FreeRTOS</li>
+                  <li class="tag">STM32F4</li>
+                  <li class="tag">Tracealyzer</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    class="text-link"
+                    href="https://github.com/abdalrahman01/FreeRTOS"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="p5Link1"
+                  >
+                    FreeRTOS repo →
+                  </a>
+                  <a
+                    class="text-link"
+                    href="https://github.com/abdalrahman01/rtmk_public"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="p5Link2"
+                  >
+                    Microkernel repo →
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="expEyebrow">Background</span>
+            <h2 class="section-title" data-i18n="expTitle">Experience &amp; technical stack</h2>
+          </div>
+
+          <div class="two-col">
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-top">
+                  <h3 class="timeline-role" data-i18n="e1Role">
+                    Engineering Intern — AI, Embedded &amp; Networking
+                  </h3>
+                  <span class="timeline-period" data-i18n="e1Period">1+ Year · Sweden</span>
+                </div>
+                <p class="timeline-org" data-i18n="e1Org">HMS Industrial Networks</p>
+                <p data-i18n="e1Desc">
+                  Tested and prototyped industrial products spanning Embedded Linux, C/C++, Python,
+                  Docker, computer vision (TFLite), and 5G/networking.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-top">
+                  <h3 class="timeline-role" data-i18n="e2Role">
+                    Field Application Support Engineer
+                  </h3>
+                  <span class="timeline-period" data-i18n="e2Period">Sweden</span>
+                </div>
+                <p class="timeline-org" data-i18n="e2Org">Nohau Solutions</p>
+                <p data-i18n="e2Desc">
+                  Provided technical application support, debugging assistance, and engineering
+                  solutions for embedded software tooling customers.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-top">
+                  <h3 class="timeline-role" data-i18n="e3Role">
+                    B.Sc. in Computer Science &amp; Engineering
+                  </h3>
+                  <span class="timeline-period" data-i18n="e3Period">Graduated ~2025 · Sweden</span>
+                </div>
+                <p class="timeline-org" data-i18n="e3Org">Halmstad University</p>
+                <p data-i18n="e3Desc">
+                  Focused on systems engineering, real-time embedded systems, machine learning, and
+                  software architecture.
+                </p>
+              </article>
+            </div>
+
+            <div class="stack-groups">
+              <div class="stack-group">
+                <h3 data-i18n="stack1Title">Languages &amp; Web</h3>
+                <ul class="tags" role="list">
+                  <li class="tag">TypeScript</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Python</li>
+                  <li class="tag">C / C++</li>
+                  <li class="tag">HTML / CSS</li>
+                  <li class="tag">Git</li>
+                </ul>
+              </div>
+
+              <div class="stack-group">
+                <h3 data-i18n="stack2Title">Automation &amp; Programmatic Video</h3>
+                <ul class="tags" role="list">
+                  <li class="tag">Remotion</li>
+                  <li class="tag">GSAP</li>
+                  <li class="tag">FFmpeg</li>
+                  <li class="tag">Playwright</li>
+                  <li class="tag">Google Apps Script</li>
+                  <li class="tag">pypdf / openpyxl / python-docx</li>
+                </ul>
+              </div>
+
+              <div class="stack-group">
+                <h3 data-i18n="stack3Title">Systems, AI &amp; Security</h3>
+                <ul class="tags" role="list">
+                  <li class="tag">Docker</li>
+                  <li class="tag">Embedded Linux</li>
+                  <li class="tag">FreeRTOS</li>
+                  <li class="tag">TensorFlow / TFLite</li>
+                  <li class="tag">CTF / AppSec</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-box">
+            <span class="eyebrow" data-i18n="contactEyebrow">Contact</span>
+            <h2 class="section-title" data-i18n="contactTitle">Let’s build something useful</h2>
+            <p data-i18n="contactLead">
+              Looking for a SaaS product demo, an automation/dashboard tool, or a reliable part-time
+              remote engineer? Send a short brief by email and I’ll get back to you promptly.
+            </p>
+            <a class="contact-email" href="mailto:abdalrahman.atieh@gmail.com">
+              abdalrahman.atieh@gmail.com
+            </a>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="mailto:abdalrahman.atieh@gmail.com"
+                data-i18n="ctaEmail"
+              >
+                Email Me
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-copy-email
+                data-feedback="contact-copy-status"
+                data-i18n="ctaCopy"
+              >
+                Copy Email
+              </button>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/abdalrahman01"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="ctaGithub"
+              >
+                GitHub
+              </a>
+            </div>
+            <p id="contact-copy-status" class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
     </main>
-    <script src="./assets/dist/js/bootstrap.bundle.min.js"></script>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="current-year">2026</span>
+          <span data-i18n="footerCopy">Abd Alrahman Atieh. Built with clean HTML &amp; CSS.</span>
+        </p>
+        <a class="text-link" href="#top" data-i18n="footerTop">Back to top ↑</a>
+      </div>
+    </footer>
   </body>
 </html>
