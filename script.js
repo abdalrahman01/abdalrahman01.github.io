@@ -5,7 +5,6 @@ const translations = {
     pageTitle: "Abd Alrahman Atieh — Computer Science Engineer",
     skipLink: "Skip to main content",
     brandName: "Abd Alrahman Atieh",
-    navServices: "Services",
     navWork: "Work",
     navExperience: "Experience",
     navContact: "Contact",
@@ -21,18 +20,6 @@ const translations = {
     ctaGithub: "GitHub",
     copiedMsg: "Email copied to clipboard.",
     copyFailMsg: "Copy failed — please use abdalrahman.atieh@gmail.com",
-
-    servicesEyebrow: "Services",
-    servicesTitle: "How I can help your team",
-    servicesLead:
-      "Focused engineering services built for startups, software teams, and remote engineering organizations.",
-
-    s1Title: "Automation & Internal Tools",
-    s1Desc:
-      "Custom dashboards, document/data automation pipelines (Python, openpyxl, python-docx, pypdf), Google Apps Script workflows, and Dockerized utilities that eliminate manual overhead.",
-    s2Title: "Embedded & Remote Software Engineering",
-    s2Desc:
-      "Flexible remote engineering support for European and international teams: FreeRTOS, Embedded Linux / C / C++, QA automation, internal scripting, and field application engineering.",
 
     workEyebrow: "Selected Work",
     workTitle: "Engineering projects & case studies",
@@ -78,7 +65,7 @@ const translations = {
     e2Period: "Dec 2024 – Feb 2025 · Malmö, Sweden",
     e2Org: "Nohau Solutions",
     e2Desc:
-      "Provided field application engineering (FAE), technical support, debugging assistance, and solutions for embedded software tooling customers.",
+      "Provided field application engineering (FAE), technical support, debugging assistance, and solutions for embedded software tooling customers — working with Lauterbach, JTAG, and Percepio Tracealyzer.",
     e3Role: "Freelance Software Engineer",
     e3Period: "Oct 2024 – Nov 2024 · Remote",
     e3Org: "Upwork",
@@ -107,7 +94,7 @@ const translations = {
     contactEyebrow: "Contact",
     contactTitle: "Let’s build something useful",
     contactLead:
-      "Looking for a remote Software or Embedded Engineer, or an automation/dashboard tool? Send a short brief by email and I’ll get back to you promptly.",
+      "Hiring for a remote Software Engineer or Embedded Software Engineer role? Reach out by email and I’ll get back to you promptly.",
     footerCopy: "Abd Alrahman Atieh. Built with clean HTML & CSS.",
     footerTop: "Back to top ↑"
   },
@@ -115,7 +102,6 @@ const translations = {
     pageTitle: "عبد الرحمن عطية — مهندس علوم حاسوب",
     skipLink: "الانتقال إلى المحتوى الرئيسي",
     brandName: "عبد الرحمن عطية",
-    navServices: "الخدمات",
     navWork: "الأعمال",
     navExperience: "الخبرة",
     navContact: "التواصل",
@@ -131,18 +117,6 @@ const translations = {
     ctaGithub: "GitHub",
     copiedMsg: "تم نسخ البريد الإلكتروني بنجاح.",
     copyFailMsg: "تعذر النسخ — استخدم abdalrahman.atieh@gmail.com",
-
-    servicesEyebrow: "الخدمات",
-    servicesTitle: "كيف أساعد فريقك أو مشروعك",
-    servicesLead:
-      "خدمات هندسية وتقنية مركّزة للشركات الناشئة، فرق التطوير، والمؤسسات العاملة عن بُعد.",
-
-    s1Title: "الأتمتة والأدوات الداخلية ولوحات التحكم",
-    s1Desc:
-      "بناء لوحات تحكم، أتمتة مستندات وبيانات بـ Python وGoogle Apps Script، وأدوات داخلية تعمل عبر Docker لتقليص العمل اليدوي الروتيني.",
-    s2Title: "هندسة الأنظمة المدمجة والبرمجيات عن بُعد",
-    s2Desc:
-      "دعم هندسي وتقني مرن للفرق الأوروبية والدولية: تطوير تطبيقات FreeRTOS وEmbedded Linux وC/C++، أتمتة الاختبارات، السكربتات الداخلية، وهندسة التطبيقات الميدانية.",
 
     workEyebrow: "أعمال مختارة",
     workTitle: "مشاريع هندسية ونماذج عمل",
@@ -188,7 +162,7 @@ const translations = {
     e2Period: "ديسمبر 2024 – فبراير 2025 · مالمو، السويد",
     e2Org: "Nohau Solutions",
     e2Desc:
-      "تقديم الدعم الفني والحلول الهندسية وتشخيص الأعطال لعملاء أدوات تطوير الأنظمة المدمجة.",
+      "تقديم الدعم الفني والحلول الهندسية وتشخيص الأعطال لعملاء أدوات تطوير الأنظمة المدمجة، والعمل على أدوات Lauterbach وJTAG وPercepio Tracealyzer.",
     e3Role: "مهندس برمجيات مستقل",
     e3Period: "أكتوبر 2024 – نوفمبر 2024 · عن بُعد",
     e3Org: "Upwork",
@@ -217,7 +191,7 @@ const translations = {
     contactEyebrow: "التواصل",
     contactTitle: "لنبني شيئاً عملياً معاً",
     contactLead:
-      "تبحث عن مهندس برمجيات أو أنظمة مدمجة عن بُعد، أو أداة أتمتة ولوحة تحكم؟ أرسل لي نبذة مختصرة عبر البريد وسأرد عليك سريعاً.",
+      "تبحث عن مهندس برمجيات أو أنظمة مدمجة للعمل عن بُعد؟ يسعدني تواصلك عبر البريد الإلكتروني وسأرد عليك سريعاً.",
     footerCopy: "عبد الرحمن عطية. مبني بـ HTML وCSS نظيف.",
     footerTop: "العودة للأعلى ↑"
   }
