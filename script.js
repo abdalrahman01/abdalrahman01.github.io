@@ -2,7 +2,7 @@ const EMAIL = "abdalrahman.atieh@gmail.com";
 
 const translations = {
   en: {
-    pageTitle: "Abd Alrahman Atieh — Software Engineer",
+    pageTitle: "Abd Alrahman Atieh — Computer Science Engineer",
     skipLink: "Skip to main content",
     brandName: "Abd Alrahman Atieh",
     navServices: "Services",
@@ -11,12 +11,13 @@ const translations = {
     navContact: "Contact",
     langButton: "العربية",
     langButtonLabel: "Switch language to Arabic",
-    statusPill: "Available for Remote & Project Work",
-    heroTitle: "Software Engineer building automation, internal tools & programmatic video.",
+    statusPill: "Computer Science Engineer · Available for Remote Work",
+    heroTitle: "Computer Science Engineer building embedded systems, automation & internal tools.",
     heroLead:
-      "B.Sc. in Computer Science & Engineering (Sweden). Former engineering intern at HMS Industrial Networks and Field Application Support Engineer at Nohau Solutions. I turn repetitive workflows and product stories into clean, reliable software.",
+      "B.Sc. in Computer Science & Engineering (Halmstad University, Sweden). Independent Software & Embedded Engineer, former Field Application Engineer at Nohau Solutions and Software Engineer at HMS Networks. I build reliable embedded software, automation pipelines, and internal tools.",
     ctaEmail: "Email Me",
     ctaCopy: "Copy Email",
+    ctaLinkedin: "LinkedIn",
     ctaGithub: "GitHub",
     copiedMsg: "Email copied to clipboard.",
     copyFailMsg: "Copy failed — please use abdalrahman.atieh@gmail.com",
@@ -24,28 +25,19 @@ const translations = {
     servicesEyebrow: "Services",
     servicesTitle: "How I can help your team",
     servicesLead:
-      "Focused engineering and production services built for startups, SaaS teams, and remote engineering organizations.",
+      "Focused engineering services built for startups, software teams, and remote engineering organizations.",
 
-    s1Title: "Programmatic Video & SaaS Demos",
+    s1Title: "Automation & Internal Tools",
     s1Desc:
-      "Short, sharp product demos and explainer videos engineered with GSAP, Remotion, and FFmpeg. Template-driven pipelines that stay consistent and fast to iterate.",
-    s2Title: "Automation & Internal Tools",
-    s2Desc:
       "Custom dashboards, document/data automation pipelines (Python, openpyxl, python-docx, pypdf), Google Apps Script workflows, and Dockerized utilities that eliminate manual overhead.",
-    s3Title: "Part-Time Remote Engineering",
-    s3Desc:
-      "Flexible remote support (10–15 hrs/week) for European and international teams: QA automation, internal scripting, embedded Linux / C / C++, and technical application support.",
+    s2Title: "Embedded & Remote Software Engineering",
+    s2Desc:
+      "Flexible remote engineering support for European and international teams: FreeRTOS, Embedded Linux / C / C++, QA automation, internal scripting, and field application engineering.",
 
     workEyebrow: "Selected Work",
     workTitle: "Engineering projects & case studies",
     workLead:
       "A curated selection of systems, automation tools, and R&D engineering work.",
-
-    p1Cat: "Programmatic Video · Open Source",
-    p1Title: "Programmatic Motion-Graphics Video Engine",
-    p1Desc:
-      "A JSON-driven deterministic GSAP motion-graphics engine with a web-based RTL visual editor, token-based theming, schema validation, and a frame-accurate Playwright + FFmpeg MP4 renderer supporting 1080×1920 and 16:9 formats.",
-    p1Link: "View repository →",
 
     p2Cat: "Automation & Dashboards",
     p2Title: "Operations & Reporting Dashboards",
@@ -59,7 +51,7 @@ const translations = {
       "Evaluated and built an automated pipeline generating 3D CAD geometry from natural-language prompts using CodeLlama and the Blender Python API, benchmarked against ChatGPT and GitHub Copilot.",
     p3Link: "Read published thesis (DiVA) →",
 
-    p4Cat: "Industrial R&D · HMS Industrial Networks",
+    p4Cat: "Industrial R&D · HMS Networks",
     p4Title: "Embedded Linux, AI & Networking Prototypes",
     p4Desc:
       "Over one year of R&D prototyping and product testing across AI edge inference, embedded Linux networking, and industrial protocols:",
@@ -76,50 +68,66 @@ const translations = {
     p5Link2: "Microkernel repo →",
 
     expEyebrow: "Background",
-    expTitle: "Experience & technical stack",
-    e1Role: "Engineering Intern — AI, Embedded & Networking",
-    e1Period: "1+ Year · Sweden",
-    e1Org: "HMS Industrial Networks",
+    expTitle: "Experience, education & credentials",
+    e1Role: "Independent Software & Embedded Engineer",
+    e1Period: "Mar 2025 – Present · Remote",
+    e1Org: "Independent Consultant",
     e1Desc:
-      "Tested and prototyped industrial products spanning Embedded Linux, C/C++, Python, Docker, computer vision (TFLite), and 5G/networking.",
-    e2Role: "Field Application Support Engineer",
-    e2Period: "Sweden",
+      "Delivering FreeRTOS application development, embedded systems engineering, automation tools, and custom software solutions for remote clients.",
+    e2Role: "Field Application Engineer",
+    e2Period: "Dec 2024 – Feb 2025 · Malmö, Sweden",
     e2Org: "Nohau Solutions",
     e2Desc:
-      "Provided technical application support, debugging assistance, and engineering solutions for embedded software tooling customers.",
-    e3Role: "B.Sc. in Computer Science & Engineering",
-    e3Period: "Graduated ~2025 · Sweden",
-    e3Org: "Halmstad University",
+      "Provided field application engineering (FAE), technical support, debugging assistance, and solutions for embedded software tooling customers.",
+    e3Role: "Freelance Software Engineer",
+    e3Period: "Oct 2024 – Nov 2024 · Remote",
+    e3Org: "Upwork",
     e3Desc:
+      "Delivered freelance software engineering, automation, and web development work for international clients.",
+    e4Role: "Software Engineer (Student Intern)",
+    e4Period: "May 2023 – Sep 2024 · Halmstad, Sweden",
+    e4Org: "HMS Networks",
+    e4Desc:
+      "Worked as a student intern for over a year testing and developing new industrial products across AI, embedded systems, Embedded Linux, C/C++, Python, Docker, computer vision, and 5G/networking.",
+    e5Role: "B.Sc. in Computer Science & Engineering",
+    e5Period: "Graduated ~2025 · Sweden",
+    e5Org: "Halmstad University",
+    e5Desc:
       "Focused on systems engineering, real-time embedded systems, machine learning, and software architecture.",
 
     stack1Title: "Languages & Web",
-    stack2Title: "Automation & Programmatic Video",
-    stack3Title: "Systems, AI & Security",
+    stack2Title: "Automation & Tooling",
+    stack3Title: "Systems, Embedded, AI & Mobile",
+    certsTitle: "Licenses & Certifications",
+    c1Text: "C++ Development in the Embedded System — Nohau Solutions (Nov 2024)",
+    c2Text: "Blockchain Development Hands-on Training Program — Kreativstormmm (Oct 2024)",
+    c3Text: "Introduction to TensorFlow for AI, ML & Deep Learning — DeepLearning.AI (Jun 2020)",
+    verifyLink: "Verify →",
 
     contactEyebrow: "Contact",
     contactTitle: "Let’s build something useful",
     contactLead:
-      "Looking for a SaaS product demo, an automation/dashboard tool, or a reliable part-time remote engineer? Send a short brief by email and I’ll get back to you promptly.",
+      "Looking for a remote Software or Embedded Engineer, or an automation/dashboard tool? Send a short brief by email and I’ll get back to you promptly.",
     footerCopy: "Abd Alrahman Atieh. Built with clean HTML & CSS.",
     footerTop: "Back to top ↑"
   },
   ar: {
-    pageTitle: "عبدالرحمن عطية — مهندس برمجيات",
+    pageTitle: "عبد الرحمن عطية — مهندس علوم حاسوب",
     skipLink: "الانتقال إلى المحتوى الرئيسي",
-    brandName: "عبدالرحمن عطية",
+    brandName: "عبد الرحمن عطية",
     navServices: "الخدمات",
     navWork: "الأعمال",
     navExperience: "الخبرة",
     navContact: "التواصل",
     langButton: "English",
     langButtonLabel: "التبديل إلى اللغة الإنجليزية",
-    statusPill: "متاح للعمل عن بُعد والمشاريع التجارية",
-    heroTitle: "مهندس برمجيات أبني الأتمتة، الأدوات الداخلية، والفيديو البرمجي.",
+    statusPill: "مهندس علوم حاسوب · متاح للعمل عن بُعد",
+    heroTitle: "مهندس علوم حاسوب أبني الأنظمة المدمجة والأتمتة والأدوات الداخلية.",
     heroLead:
-      "بكالوريوس علوم وهندسة الحاسوب من السويد، وخبرة سابقة في شركتي HMS Industrial Networks وNohau Solutions. أحوّل الأعمال المتكررة وقصص المنتجات إلى برمجيات نظيفة وقوالب عملية عالية الدقة.",
+      "بكالوريوس علوم وهندسة الحاسوب من جامعة هالمستاد (السويد). مهندس برمجيات وأنظمة مدمجة مستقل، وعملت سابقاً مهندس تطبيقات ميداني في Nohau Solutions ومهندس برمجيات في HMS Networks. أبني برمجيات الأنظمة المدمجة وأدوات الأتمتة والأنظمة الداخلية الموثوقة.",
     ctaEmail: "راسلني عبر البريد",
     ctaCopy: "نسخ البريد",
+    ctaLinkedin: "LinkedIn",
     ctaGithub: "GitHub",
     copiedMsg: "تم نسخ البريد الإلكتروني بنجاح.",
     copyFailMsg: "تعذر النسخ — استخدم abdalrahman.atieh@gmail.com",
@@ -127,28 +135,19 @@ const translations = {
     servicesEyebrow: "الخدمات",
     servicesTitle: "كيف أساعد فريقك أو مشروعك",
     servicesLead:
-      "خدمات هندسية وتقنية مركّزة للشركات الناشئة، فرق SaaS، وفرق التطوير العاملة عن بُعد.",
+      "خدمات هندسية وتقنية مركّزة للشركات الناشئة، فرق التطوير، والمؤسسات العاملة عن بُعد.",
 
-    s1Title: "فيديوهات تعريفية وموشن غرافيكس برمجي",
+    s1Title: "الأتمتة والأدوات الداخلية ولوحات التحكم",
     s1Desc:
-      "إنتاج فيديوهات قصيرة واحترافية لشرح التطبيقات والمنتجات باستخدام GSAP وRemotion وFFmpeg، عبر قوالب برمجية سريعة التعديل ومتسقة بصرياً.",
-    s2Title: "الأتمتة والأدوات الداخلية ولوحات التحكم",
-    s2Desc:
       "بناء لوحات تحكم، أتمتة مستندات وبيانات بـ Python وGoogle Apps Script، وأدوات داخلية تعمل عبر Docker لتقليص العمل اليدوي الروتيني.",
-    s3Title: "عمل هندسي جزئي عن بُعد",
-    s3Desc:
-      "دعم تقني وهندسي مرن (10–15 ساعة أسبوعياً) للشركات الأوروبية والدولية: أتمتة الاختبارات، السكربتات الداخلية، الأنظمة المدمجة (Embedded Linux / C / C++)، والدعم الفني للتطبيقات.",
+    s2Title: "هندسة الأنظمة المدمجة والبرمجيات عن بُعد",
+    s2Desc:
+      "دعم هندسي وتقني مرن للفرق الأوروبية والدولية: تطوير تطبيقات FreeRTOS وEmbedded Linux وC/C++، أتمتة الاختبارات، السكربتات الداخلية، وهندسة التطبيقات الميدانية.",
 
     workEyebrow: "أعمال مختارة",
     workTitle: "مشاريع هندسية ونماذج عمل",
     workLead:
       "مختارات من الأنظمة والأدوات البرمجية وأعمال البحث والتطوير.",
-
-    p1Cat: "فيديو برمجي · مفتوح المصدر",
-    p1Title: "محرك قوالب موشن غرافيكس برمجي",
-    p1Desc:
-      "محرك رسوم متحركة حتمي يعتمد على GSAP وملفات JSON مع محرر ويب مرئي يدعم العربية (RTL)، ونظام ثيمات متكامل، وتصدير MP4 دقيق بالإطار عبر Playwright وFFmpeg بدقتي 1080×1920 و16:9.",
-    p1Link: "عرض المستودع ←",
 
     p2Cat: "الأتمتة ولوحات التحكم",
     p2Title: "لوحات تحكم وتقارير تشغيلية",
@@ -162,7 +161,7 @@ const translations = {
       "تصميم واختبار مسار برمجي لتوليد نماذج ثلاثية الأبعاد من وصف نصي عبر CodeLlama وBlender Python API ومقارنة النتائج مع ChatGPT وGitHub Copilot.",
     p3Link: "قراءة البحث المنشور (DiVA) ←",
 
-    p4Cat: "بحث وتطوير صناعي · HMS Industrial Networks",
+    p4Cat: "بحث وتطوير صناعي · HMS Networks",
     p4Title: "نماذج أنظمة مدمجة وذكاء اصطناعي وشبكات",
     p4Desc:
       "أكثر من عام في البحث والتطوير واختبار المنتجات الصناعية في مجالات الذكاء الاصطناعي الطرفي، Embedded Linux، والشبكات:",
@@ -179,32 +178,47 @@ const translations = {
     p5Link2: "مستودع النواة ←",
 
     expEyebrow: "الخلفية المهنية",
-    expTitle: "الخبرة والمكدس التقني",
-    e1Role: "متدرب هندسة — الذكاء الاصطناعي والأنظمة المدمجة والشبكات",
-    e1Period: "أكثر من عام · السويد",
-    e1Org: "HMS Industrial Networks",
+    expTitle: "الخبرة والتعليم والشهادات",
+    e1Role: "مهندس برمجيات وأنظمة مدمجة مستقل",
+    e1Period: "مارس 2025 – الآن · عن بُعد",
+    e1Org: "مستشار هندسي مستقل",
     e1Desc:
-      "تطوير واختبار نماذج صناعية في Embedded Linux، C/C++، Python، Docker، الرؤية الحاسوبية (TFLite)، وشبكات 5G.",
-    e2Role: "مهندس دعم تطبيقات ميداني",
-    e2Period: "السويد",
+      "تطوير تطبيقات FreeRTOS والأنظمة المدمجة وأدوات الأتمتة وحلول البرمجيات المخصصة لعملاء عن بُعد.",
+    e2Role: "مهندس تطبيقات ميداني (FAE)",
+    e2Period: "ديسمبر 2024 – فبراير 2025 · مالمو، السويد",
     e2Org: "Nohau Solutions",
     e2Desc:
-      "تقديم الدعم الفني والحلول الهندسية لعملاء أدوات تطوير الأنظمة المدمجة.",
-    e3Role: "بكالوريوس علوم وهندسة الحاسوب",
-    e3Period: "تخرج ~2025 · السويد",
-    e3Org: "جامعة هالمستاد (Halmstad University)",
+      "تقديم الدعم الفني والحلول الهندسية وتشخيص الأعطال لعملاء أدوات تطوير الأنظمة المدمجة.",
+    e3Role: "مهندس برمجيات مستقل",
+    e3Period: "أكتوبر 2024 – نوفمبر 2024 · عن بُعد",
+    e3Org: "Upwork",
     e3Desc:
+      "تنفيذ مشاريع هندسة برمجيات وأتمتة وتطوير ويب لعملاء دوليين.",
+    e4Role: "مهندس برمجيات (متدرب)",
+    e4Period: "مايو 2023 – سبتمبر 2024 · هالمستاد، السويد",
+    e4Org: "HMS Networks",
+    e4Desc:
+      "عملت لأكثر من عام في تطوير واختبار منتجات صناعية جديدة في الذكاء الاصطناعي، الأنظمة المدمجة، Embedded Linux، C/C++، Python، Docker، الرؤية الحاسوبية، وشبكات 5G.",
+    e5Role: "بكالوريوس علوم وهندسة الحاسوب",
+    e5Period: "تخرج ~2025 · السويد",
+    e5Org: "جامعة هالمستاد (Halmstad University)",
+    e5Desc:
       "تركيز على هندسة الأنظمة، الأنظمة المدمجة في الوقت الحقيقي، تعلم الآلة، وهندسة البرمجيات.",
 
     stack1Title: "اللغات وتطوير الويب",
-    stack2Title: "الأتمتة والفيديو البرمجي",
-    stack3Title: "الأنظمة والذكاء الاصطناعي والأمن",
+    stack2Title: "الأتمتة والأدوات",
+    stack3Title: "الأنظمة المدمجة والذكاء الاصطناعي والجوال",
+    certsTitle: "الشهادات والرخص المهنية",
+    c1Text: "تطوير C++ للأنظمة المدمجة — Nohau Solutions (نوفمبر 2024)",
+    c2Text: "برنامج التدريب العملي لتطوير البلوكتشين — Kreativstormmm (أكتوبر 2024)",
+    c3Text: "مقدمة في TensorFlow للذكاء الاصطناعي وتعلم الآلة — DeepLearning.AI (يونيو 2020)",
+    verifyLink: "تحقق ←",
 
     contactEyebrow: "التواصل",
     contactTitle: "لنبني شيئاً عملياً معاً",
     contactLead:
-      "تحتاج فيديو تعريفي لمنتجك، أداة أتمتة أو لوحة تحكم، أو مهندساً موثوقاً لعمل جزئي عن بُعد؟ أرسل لي نبذة مختصرة عبر البريد وسأرد عليك سريعاً.",
-    footerCopy: "عبدالرحمن عطية. مبني بـ HTML وCSS نظيف.",
+      "تبحث عن مهندس برمجيات أو أنظمة مدمجة عن بُعد، أو أداة أتمتة ولوحة تحكم؟ أرسل لي نبذة مختصرة عبر البريد وسأرد عليك سريعاً.",
+    footerCopy: "عبد الرحمن عطية. مبني بـ HTML وCSS نظيف.",
     footerTop: "العودة للأعلى ↑"
   }
 };
